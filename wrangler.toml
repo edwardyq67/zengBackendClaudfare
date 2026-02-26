@@ -1,0 +1,21 @@
+name = "zengbackend"
+compatibility_date = "2025-02-04"
+pages_build_output_dir = ".vercel/output/static"
+
+compatibility_flags = [ "nodejs_compat" ]
+
+
+[vars]
+NODE_ENV = "development"
+
+[[d1_databases]]
+binding = "zeng_d1"
+database_name = "historias-db"
+database_id = "33f95ba7-5a71-43c4-9f49-25729d612c4d"
+
+
+[[r2_buckets]]
+binding = "zeng_r2"
+bucket_name = "zeng20613786946"
+
+
